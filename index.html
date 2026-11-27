@@ -156,7 +156,7 @@
     }
 
     /* =========================================================
-       BOTÕES MATERIAL 3 (SEM SOMBRAS E SEM TRANSPARÊNCIA)
+       BOTÕES MATERIAL 3 
        ========================================================= */
     .m3-btn {
       display: inline-flex;
@@ -971,8 +971,6 @@
   </style>
 </head>
 <body>
-
-  <!-- TOP APP BAR (SÓLIDA, SEM P E SEM TRANSPARÊNCIA) -->
   <header class="top-app-bar">
     <div class="container top-app-bar-inner">
       <a href="#inicio" class="campaign-wordmark" aria-label="Lista P - Início">Lista P</a>
@@ -986,7 +984,6 @@
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero" id="inicio">
       <div class="container hero-grid">
         <div>
@@ -996,8 +993,7 @@
           </div>
 
           <h1 class="hero-title">
-            palvras <span class="highlight">muito</span> fodas<br />
-            Vota <span class="highlight">Lista P</span>.
+            Vota <br> <span class="highlight">Lista P</span>
           </h1>
 
           <p class="hero-desc">
@@ -1007,11 +1003,11 @@
           <div class="hero-actions">
             <a href="#propostas" class="m3-btn m3-btn-filled">
               <span class="material-symbols-rounded">lightbulb</span>
-              Conhecer Propostas
+              Conhecer As Propostas
             </a>
             <a href="#redes" class="m3-btn m3-btn-tonal">
               <span class="material-symbols-rounded">arrow_downward</span>
-              Seguir Lista P
+              Seguir Lista P nas Redes
             </a>
           </div>
 
@@ -1047,11 +1043,11 @@
       </div>
     </section>
 
-    <!-- PROPOSTAS (APENAS 3 MEDIDAS, SEM CATEGORIAS) -->
+    <!-- PROPOSTAS -->
     <section class="section" id="propostas">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Projeto de Recomendação</span>
+          <span class="section-kicker">As Nossas ideias</span>
           <h2 class="section-title">As Nossas 3 Medidas</h2>
           <p class="section-lead">
             Descobre as três medidas que a Lista P defende.
@@ -1082,14 +1078,12 @@
       </div>
     </section>
 
-    <!-- EQUIPA (10 PESSOAS, SEM P1..P10 E SEM DESCRIÇÕES) -->
     <section class="section" id="equipa">
       <div class="container">
         <div class="m3-surface-box">
           <span class="section-kicker">Quem sao os trabalhadores nao remonerados??</span>
           <h2 class="section-title" style="margin-top:4px;">Equipa Lista P</h2>
 
-          <!-- Podes editar os 10 Escravos diretamente aqui -->
           <div class="team-list">
             <div class="team-member"><h4>Heitore Linhares</h4></div>
             <div class="team-member"><h4>Thaila Frncisco</h4></div>
@@ -1105,8 +1099,6 @@
         </div>
       </div>
     </section>
-
-    <!-- PARTICIPA (SÓ DM NO INSTA) -->
     <section class="section" id="participa">
       <div class="container">
         <div class="idea-card">
@@ -1132,7 +1124,7 @@
     <section class="section" id="redes">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Acompanha a Campanha</span>
+          <span class="section-kicker">Acompanha A Lista</span>
           <h2 class="section-title">Segue a Lista P nas Redes</h2>
         </div>
 
@@ -1220,7 +1212,6 @@
   </nav>
 
   <script>
-    // 1. Deteção automática do modo escuro (atualiza também a barra do navegador móvel)
     const darkMedia = window.matchMedia('(prefers-color-scheme: dark)');
     const metaTheme = document.getElementById('meta-theme-color');
 
@@ -1230,7 +1221,6 @@
     syncThemeColor(darkMedia);
     darkMedia.addEventListener('change', syncThemeColor);
 
-    // 2. Estado ativo na barra de navegação ao fazer scroll
     const navItems = document.querySelectorAll('.nav-pill, .bottom-nav-item');
     const sections = document.querySelectorAll('section[id]');
 
