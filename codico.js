@@ -27,5 +27,5 @@ function topscreto(){
     alert("tu foste rickrolado :p")
     console.info("o usuario roi rickrolado")
     console.log("a redirecionar para o youtube")
-    window.open("https://youtu.be/xvFZjo5PgG0?si=SgjPfj4QdKpmlrN7", "_blank", "noopener,noreferrer")
+    window.open("https://youtu.be/xvFZjo5PgG0", "_blank", "noopener,noreferrer")
 }
