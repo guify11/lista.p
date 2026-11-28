@@ -804,11 +804,24 @@
       border-top-color: var(--md-sys-color-secondary);
       transform: translateY(18px);
     }
+    .proposal-card:nth-child(5) {
+      border-top-color: var(--md-sys-color-secondary);
+      transform: translateY(18px);
+    }
+    .proposal-card:nth-child(8) {
+      border-top-color: var(--md-sys-color-secondary);
+      transform: translateY(18px);
+    }
 
     .proposal-card:nth-child(3) {
       border-top-color: var(--md-sys-color-tertiary);
     }
-
+    .proposal-card:nth-child(6) {
+      border-top-color: var(--md-sys-color-tertiary);
+    }
+    .proposal-card:nth-child(9) {
+      border-top-color: var(--md-sys-color-tertiary);
+    }
     .proposal-num {
       font-size: 4rem;
       line-height: 0.8;
