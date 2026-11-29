@@ -53,15 +53,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Iniciar processo
-        uses: actions/checkout@v6
+        uses: actions/checkout@main
       - name: Configurar a pagina
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@main
       - name: Fazer Upload
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@main
         with:
+          # Upload entire repository
           path: '.'
       - name: Entregrar a pagina
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@main
     
   
