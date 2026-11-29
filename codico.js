@@ -29,3 +29,9 @@ function topscreto(){
     console.log("a redirecionar para o youtube")
     window.open("https://youtu.be/xvFZjo5PgG0", "_blank", "noopener,noreferrer")
 }
+function click(tipo_contacto, pessoa){
+  gtag('event', 'Conatcto', {
+    'Destinatario': pessoa,
+    'tipo_contacto': tipo_contacto
+  });
+}
