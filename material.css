@@ -6,6 +6,7 @@
 
       --cor-logo-zap: #13b74fc7;
       --cor-logo-discord: #5865F2;
+      --cor-logo-YouTube: #bc4b47;
 
       --md-font-display: 'Outfit', system-ui, -apple-system, sans-serif;
       --md-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -59,6 +60,7 @@
 
         --cor-logo-discord: #5865F2;
         --cor-logo-zap: #23c65fc7;
+        --cor-logo-YouTube: #C4302B;
 
         --md-sys-color-primary: #FFB59E;
         --md-sys-color-primary-hover: #FFA083;
