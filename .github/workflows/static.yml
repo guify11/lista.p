@@ -35,8 +35,8 @@ jobs:
         with:
           directory: ./
           check_favicon: false
-          ignore_url: "https://fonts.googleapis.com,https://fonts.gstatic.com"
-          ignore_url_re: "/google.*\\.html/,/instagram\\.com/"
+          ignore_url_re: "fonts\\.googleapis\\.com|fonts\\.gstatic\\.com|instagram\\.com"
+          validator_ignore: "/.*google3ef9cd01ddd86b37\\.html.*/"
       - name: verificar tudo
         uses: remarkablemark/page-test-action@v1.0.6
         with:
