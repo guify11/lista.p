@@ -23,13 +23,13 @@ concurrency:
 
 jobs:
   # Single deploy job since we're just deploying
-  deploy:
+  Publicar-pagina:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Iniciar processo
         uses: actions/checkout@main
       - name: Configurar a pagina
         uses: actions/configure-pages@main
@@ -38,6 +38,6 @@ jobs:
         with:
           # Upload entire repository
           path: '.'
-      - name: Entregrar para GitHub Pages
+      - name: Entregrar a pagina
         id: deployment
         uses: actions/deploy-pages@main
