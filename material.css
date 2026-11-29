@@ -2,6 +2,10 @@
 
     :root {
       color-scheme: light dark;
+      --cor-texto: black;
+
+      --cor-logo-zap: #13b74fc7;
+      --cor-logo-discord: #5865F2;
 
       --md-font-display: 'Outfit', system-ui, -apple-system, sans-serif;
       --md-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
@@ -51,6 +55,11 @@
 
     @media (prefers-color-scheme: dark) {
       :root {
+        --cor-texto: white;
+
+        --cor-logo-discord: #5865F2;
+        --cor-logo-zap: #23c65fc7;
+
         --md-sys-color-primary: #FFB59E;
         --md-sys-color-primary-hover: #FFA083;
         --md-sys-color-on-primary: #5C1904;
@@ -924,7 +933,7 @@
       }
 
       .team-list {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(1, 1fr);
       }
 
       .footer-inner {
@@ -932,3 +941,6 @@
         flex-direction: column;
       }
     }
+.DM-zap{
+  background-color: #25D366;
+}
