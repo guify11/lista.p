@@ -35,3 +35,29 @@ function trackContact(tipo_contacto, pessoa){
     'tipo_contacto': tipo_contacto
   });
 }
+
+const RedesLink = {
+  'instagram.com': 'Instagram',
+  'youtube.com': 'YouTube',
+  'youtu.be': 'YouTube',
+  'tiktok.com': 'TikTok',
+  'discord.com': 'Discord',
+  'wa.me': 'WhatsApp'
+};
+
+document.addEventListener('click', (event) => {
+  if (!(event.target instanceof Element)) return;
+
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+
+  const hostname = new URL(link.href, window.location.href).hostname.replace(/^www\./, '');
+  const network = RedesLink[hostname];
+  if (!network) return;
+
+  gtag('event', 'Redes_Acesso', {
+    social_network: network,
+    link_url: link.href,
+    link_text: link.textContent.trim() || link.getAttribute('aria-label') || network
+  });
+});
